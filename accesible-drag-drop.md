@@ -36,13 +36,33 @@ Aria-dropeffect geeft aan wat voor een operatie gebeurt, als het element gedropt
 
 ### Ensure objects can be reached using the keyboard
 
+Elk element dat sleepbaar is moet bereikbaar zijn door middel van het toetsenbord. Sommige elementen zijn al bereikbaar met alleen het toetsenbord. Voor de elementen die dat niet zijn, kan men de `tabindex` attribute gebruiken. \
+
+Een tabindex attributev value van 0 zet de elementen in tab volgorde die gelijk is aan de volgorde dat de elementen in de bron staan. Een negatieve value zorgt ervoor dat het niet in de tab lijst staat. Een negatieve waarde kan men gebruiken om custom toetsen te gebruiken.
+
 ### Identify draggable objects
+
+Elementen die sleepbaar zijn moeten een `aria-grabbed="false"` attribute hebben, om aan te geven dat de elementen sleepbaar zijn, maar momenteel niet geselecteerd zijn.
+
+**Het is belangrijk dat men ook visuele feedback geeft aan gebruikers die alleen het toetsenbord gebruiken.** Dit kan men bereiken door CSS selector `:focus` te gebruiken.
 
 ### Ensure the user can initiate the drag operation with the keyboard
 
+Het moet mogelijk zijn voor de gebruiker om één of meerdere elementen te selecteren om te verslepen. Voor elk item dat is geselecteerd moet `aria-grabbed` op `true` worden gezet. Voor het selecteren kan men een [keydown event](https://developer.mozilla.org/en-US/docs/Web/API/Document/keydown_event) gebruiken.
+
+#
+
+Notitie van Marten: Gebruik `li[aria-grabbed='true']` voor visuele feedback. Plus controleer of `aria-grabbed === true` om ervoor te zorgen dat het element ook gedeselecteerd kan worden.
+
+#
+
 ### Identify the drop targets
 
+Nadat de sleepbare elementen zijn geselecteerd, moeten toegestane targets geidentificiteerd worden. Hier kan men `aria-dropeffect` voor gebruiken. Ook hierbij voegt men een class toe voor visuele feedback.
+
 ### Ensure drop can be executed using the keyboard
+
+Door een navigatie menu te laten verschijnen kan men het gewenste target kiezen.
 
 ### Cancelling the drag operation
 
