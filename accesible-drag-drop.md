@@ -52,7 +52,7 @@ Het moet mogelijk zijn voor de gebruiker om één of meerdere elementen te selec
 
 #
 
-Notitie van Marten: Gebruik `li[aria-grabbed='true']` voor visuele feedback. Plus controleer of `aria-grabbed === true` om ervoor te zorgen dat het element ook gedeselecteerd kan worden.
+**Note:** Gebruik `li[aria-grabbed='true']` voor visuele feedback. Plus controleer of `aria-grabbed === true` om ervoor te zorgen dat het element ook gedeselecteerd kan worden.
 
 #
 
